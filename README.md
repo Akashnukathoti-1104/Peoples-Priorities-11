@@ -1,8 +1,6 @@
 # People's Priorities — AI-Powered Civic Governance Platform
 
-**Team Name:** Dominators
-**Team Lead:** Nukathoti Akash
-**Team member:** Siva nandha teja
+Live Demo:(https://dominators-project1.onrender.com)
 
 ---
 
